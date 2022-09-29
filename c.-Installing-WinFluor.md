@@ -7,6 +7,6 @@ To install WinFluor:
 1. Install the driver software and support library supplied with your camera. Note. For both Andor and PCO cameras, the respective Software Development Kit (SDK) libraries providing support for 3rd party software must also be installed. 
 1. If the camera uses a specialised interface board, install it in the computer.
 1. Check that the camera is configured and functioning correctly using the test software supplied with the camera.
-1. Install the WinFluor program using the setup program downloaded from
+1. Install the WinFluor program using the latest setup program downloaded from
 
 https://github.com/johndempster/WinFluorXE/releases/tag/VX.X.X
