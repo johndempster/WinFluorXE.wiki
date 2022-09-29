@@ -9,4 +9,4 @@ To install WinFluor:
 1. Check that the camera is configured and functioning correctly using the test software supplied with the camera.
 1. Install the WinFluor program using the setup program downloaded from
 
-http://spider.science.strath.ac.uk/sipbs/page.php?show=software_imaging
+https://github.com/johndempster/WinFluorXE/releases/tag/VX.X.X
